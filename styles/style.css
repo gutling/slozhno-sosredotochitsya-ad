@@ -10,7 +10,6 @@
   line-height: var(--line-height-text, 1.3);
   color: var(--color, #F1B2CE);
   background-color: var(--background-color, #000028);
-  background-attachment: fixed;
 }
 
 .content {
